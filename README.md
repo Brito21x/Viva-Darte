@@ -72,12 +72,12 @@ This project was conceived, designed, and implemented end-to-end as an individua
 ### 1. Landing Page
 Public home page introducing the school, modalities, and instructors.
 
-![Landing Page](docs/screenshots/01-landing-page.jpg)
+![Landing Page](docs/screenshots/01-landing-page.png)
 
 ### 2. Login
 Role-based authentication screen for Guardians and Instructors (with reCAPTCHA protection and test credentials).
 
-![Login](docs/screenshots/02-login.jpg)
+![Login](docs/screenshots/02-login.png)
 
 ### 3. Weekly Class Schedule (Agenda)
 Interactive weekly timetable allowing Guardians to view student schedules and manage modality enrollments.
@@ -92,7 +92,7 @@ Private coaching booking calendar and real-time request status tracking.
 ### 5. Community Costume Marketplace
 Peer-to-peer and school costume listings for sale and loan with filtering and photo previews.
 
-![Marketplace Comunitário](docs/screenshots/05-marketplace-comunitario.jpg)
+![Marketplace Comunitário](docs/screenshots/05-marketplace-comunitario.png)
 
 ### 6. My Costumes ("Os Meus Figurinos")
 Personal costume inventory management where users can edit, remove, or list items on the marketplace.

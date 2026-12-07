@@ -6,9 +6,9 @@
 
 > A production full-stack web application that centralizes all operations of a dance school — connecting administrators, instructors, and guardians in a single, role-based, end-to-end secured platform.
 
-[![In Production](https://img.shields.io/badge/Status-In_Production-success?style=flat-square&logo=railway&logoColor=white)](https://vivadarte-production.up.railway.app)
-[![API](https://img.shields.io/badge/API-Operational-46E3B7?style=flat-square&logo=render&logoColor=white)](https://api-vivadarte.onrender.com/api/health)
-[![Database](https://img.shields.io/badge/AWS_RDS-MySQL_8-FF9900?style=flat-square&logo=mysql&logoColor=white)](https://aws.amazon.com/rds/)
+[![Completed](https://img.shields.io/badge/Status-Completed_%26_Finalized-success?style=flat-square&logo=github&logoColor=white)](https://github.com/Brito21x/vivadarte)
+[![API](https://img.shields.io/badge/API-Node.js_%2B_Express-46E3B7?style=flat-square&logo=render&logoColor=white)](https://github.com/Brito21x/vivadarte)
+[![Database](https://img.shields.io/badge/Database-SQL_Server_%2F_AWS_RDS-FF9900?style=flat-square&logo=microsoftsqlserver&logoColor=white)](https://aws.amazon.com/rds/)
 [![React](https://img.shields.io/badge/React-19.2-61DAFB?style=flat-square&logo=react&logoColor=white)](https://react.dev)
 [![Node](https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![Tests](https://img.shields.io/badge/Tests-Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)](https://vitest.dev)
@@ -28,6 +28,7 @@
 
 - [Academic Context](#academic-context)
 - [Overview](#overview)
+- [Screenshots](#screenshots)
 - [The Problem and Solution](#the-problem-and-solution)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
@@ -62,7 +63,56 @@
 
 The solution delivers a cohesive digital ecosystem where each stakeholder — administrators, instructors, and guardians — interacts through a dedicated, role-tailored interface backed by a secure REST API. The system enforces role-based access control (RBAC), maintains a comprehensive audit log of sensitive operations, and deploys resiliently across three cloud targets: a static CDN on Railway, a Node.js runtime on Render, and a managed relational database on AWS RDS.
 
-This project was conceived, designed, and implemented end-to-end as an individual effort, spanning requirements analysis, data modeling, API design, frontend engineering, automated testing, and cloud deployment.
+This project was conceived, designed, and implemented end-to-end as an individual effort, spanning requirements analysis, data modeling, API design, frontend engineering, automated testing, and cloud deployment. **The project is now concluded and finalized.**
+
+---
+
+## Screenshots
+
+### 1. Landing Page
+Public home page introducing the school, modalities, and instructors.
+
+![Landing Page](docs/screenshots/01-landing-page.jpg)
+
+### 2. Login
+Role-based authentication screen for Guardians and Instructors (with reCAPTCHA protection and test credentials).
+
+![Login](docs/screenshots/02-login.jpg)
+
+### 3. Weekly Class Schedule (Agenda)
+Interactive weekly timetable allowing Guardians to view student schedules and manage modality enrollments.
+
+![Agenda](docs/screenshots/03-agenda.png)
+
+### 4. Coaching (Guardian View)
+Private coaching booking calendar and real-time request status tracking.
+
+![Coaching](docs/screenshots/04-coaching.png)
+
+### 5. Community Costume Marketplace
+Peer-to-peer and school costume listings for sale and loan with filtering and photo previews.
+
+![Marketplace Comunitário](docs/screenshots/05-marketplace-comunitario.jpg)
+
+### 6. My Costumes ("Os Meus Figurinos")
+Personal costume inventory management where users can edit, remove, or list items on the marketplace.
+
+![Os Meus Figurinos](docs/screenshots/06-meus-figurinos.png)
+
+### 7. My Costume Requests ("As Minhas Requisições")
+Tracking active, approved, and pending costume loan requests along with payment and return details.
+
+![As Minhas Requisições](docs/screenshots/07-minhas-requisicoes.png)
+
+### 8. Instructor Coaching Menu
+Instructor dashboard for managing weekly availability windows, responding to coaching requests, and viewing scheduled sessions.
+
+![Menu de Coaching do Professor](docs/screenshots/08-coaching-professor.png)
+
+### 9. Coordination Admin Dashboard
+Centralized administration panel with system-wide metrics, user approvals, coaching management, billing, inventory, and audit logs.
+
+![Painel de Admin da Coordenação](docs/screenshots/09-painel-admin.png)
 
 ---
 
@@ -209,6 +259,9 @@ Key technical choices that shaped the project and their rationale:
 
 ```
 vivadarte/
+│
+├── docs/
+│   └── screenshots/                       # Visual showcase screenshots for README
 │
 ├── frontend/                              # React 19 · Vite 8
 │   ├── src/
